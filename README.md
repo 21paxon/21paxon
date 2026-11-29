@@ -29,7 +29,7 @@ I work across the full development lifecycle: analysis, architecture, implementa
 |---|---|
 | 📍 **Location** | Kigali, Rwanda |
 | 🎓 **Education** | BTech in Information Technology, Rwanda Polytechnic (Musanze College) |
-| 💼 **Current role** | IT Instructor, Muhanga Technical Center |
+| 💼 **Current role** | BTech IT student, Rwanda Polytechnic (Musanze College) |
 | 🎯 **Focus areas** | Backend development · Network engineering · IoT · DevOps · Machine Learning |
 
 ---
@@ -165,7 +165,7 @@ I work across the full development lifecycle: analysis, architecture, implementa
 ## Experience
 
 **IT Instructor** · Muhanga Technical Center
-*Muhanga, Rwanda · September 2025 – 2026*
+*Muhanga, Rwanda · September 2025 – October 2026*
 
 - Taught software development, computer networking, and IT fundamentals through hands-on practice
 - Mentored learners through programming exercises and team software projects
