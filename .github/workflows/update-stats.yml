@@ -1,23 +1,30 @@
-
-name: Update GitHub Profile Statistics
+name: Update GitHub Profile
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 */6 * * *"   # every 6 hours
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-stats.yml"
+      - "scripts/**"
 
 permissions:
   contents: write
 
-jobs:
-  update-stats:
-    runs-on: ubuntu-latest
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
 
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
     steps:
-      - name: Checkout Repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate GitHub Statistics
+      - name: Generate GitHub statistics
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
@@ -25,21 +32,40 @@ jobs:
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate Most Used Languages
+      - name: Generate most used languages
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=github_dark&hide_border=true&langs_count=6
+          options: username=${{ github.repository_owner }}&layout=compact&theme=github_dark&hide_border=true&langs_count=8
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit Updated Statistics
+      - name: Update README sections
+        run: python3 scripts/update_readme.py
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add profile/*.svg
-
-          git commit -m "Update GitHub profile statistics" || exit 0
-
+          git add README.md profile/*.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Update GitHub profile"
+          git pull --rebase
           git push
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Publish snake to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
