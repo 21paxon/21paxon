@@ -40,7 +40,8 @@ I work across the full development lifecycle: analysis, architecture, implementa
 - **Database design:** relational modelling, normalization, schemas, and migrations
 - **Networking and infrastructure:** TCP/IP, subnetting, routing and switching, VLANs, troubleshooting, Linux and Windows administration
 - **IoT and embedded systems:** ESP32 and Arduino, sensor integration, Wi-Fi communication, monitoring and automation
-- **Delivery:** Git workflows, CI/CD with GitHub Actions, and deployment to Netlify, Vercel, and Render
+- **Delivery:** Git workflows and deployment to Netlify, Vercel, and Render
+- **DevOps:** CI/CD pipelines with GitHub Actions and Jenkins, containers with Docker and Kubernetes, Nginx, and project tracking with Jira
 - **Data and ML:** data cleaning, exploratory analysis, feature engineering, and model training with scikit-learn
 
 ---
@@ -83,6 +84,11 @@ I work across the full development lifecycle: analysis, architecture, implementa
 **DevOps and Tools**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
@@ -193,7 +199,7 @@ I work across the full development lifecycle: analysis, architecture, implementa
 
 ## Currently Learning
 
-- **DevOps:** CI/CD, GitHub Actions, Linux, deployment automation
+- **DevOps (going deeper):** advanced CI/CD, Linux, deployment automation
 - **Machine Learning:** predictive modelling and scikit-learn
 - **Software Engineering:** system architecture, secure development, software quality
 - **Cloud:** application hosting, infrastructure, and deployment practices
