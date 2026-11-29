@@ -190,8 +190,8 @@ I work across the full development lifecycle: analysis, architecture, implementa
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=21paxon&show_icons=true&hide_border=true&theme=transparent&title_color=007ACC&icon_color=007ACC&text_color=6e7681&count_private=true" alt="GitHub Statistics" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=21paxon&layout=compact&hide_border=true&theme=transparent&title_color=007ACC&text_color=6e7681&langs_count=8" alt="Most Used Languages" width="49%" />
+<img src="./profile/stats.svg" alt="GitHub Statistics" width="49%" />
+<img src="./profile/top-langs.svg" alt="Most Used Languages" width="49%" />
 
 <img src="https://streak-stats.demolab.com?user=21paxon&hide_border=true&theme=transparent&ring=007ACC&fire=007ACC&currStreakLabel=007ACC&sideLabels=6e7681&currStreakNum=6e7681&sideNums=6e7681&dates=6e7681" alt="Contribution streak" width="70%" />
 
