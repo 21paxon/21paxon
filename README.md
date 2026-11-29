@@ -137,14 +137,28 @@ I work across the full development lifecycle: analysis, architecture, implementa
 *Updated automatically from my GitHub account.*
 
 <!--START_SECTION:repos-->
+| Repository | Description | Language | Stars | Last push |
+|---|---|---|---|---|
+| [**NodeJS-Learning1**](https://github.com/21paxon/NodeJS-Learning1) | — | JavaScript | 0 | 29 Nov 2026 |
+| [**22RP00079**](https://github.com/21paxon/22RP00079) | — | R | 0 | 26 Nov 2026 |
+| [**WebApp-Project**](https://github.com/21paxon/WebApp-Project) | — | HTML | 0 | 24 Nov 2026 |
+| [**devops**](https://github.com/21paxon/devops) | — | HTML | 0 | 24 Nov 2026 |
+| [**NewsHub**](https://github.com/21paxon/NewsHub) | — | Roff | 0 | 17 Nov 2026 |
+| [**FULL_ML_PROJECT**](https://github.com/21paxon/FULL_ML_PROJECT) | — | R | 0 | 15 Nov 2026 |
 <!--END_SECTION:repos-->
 
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+- 🌱 Created a branch in [21paxon/22RP00079](https://github.com/21paxon/22RP00079) · 26 Nov 2026
+- 🌱 Created a branch in [21paxon/WebApp-Project](https://github.com/21paxon/WebApp-Project) · 24 Nov 2026
+- ⬆️ Pushed to [21paxon/WebApp-Project](https://github.com/21paxon/WebApp-Project) · 24 Nov 2026
+- ⬆️ Pushed to [21paxon/devops](https://github.com/21paxon/devops) · 24 Nov 2026
+- 🔀 Merged a pull request in [21paxon/WebApp-Project](https://github.com/21paxon/WebApp-Project) · 24 Nov 2026
+- 🔀 Opened a pull request in [21paxon/WebApp-Project](https://github.com/21paxon/WebApp-Project) · 24 Nov 2026
 <!--END_SECTION:activity-->
 
-<sub>Last refreshed: <!--START_SECTION:updated-->never<!--END_SECTION:updated--></sub>
+<sub>Last refreshed: <!--START_SECTION:updated-->29 Nov 2026, 14:42 (Kigali)<!--END_SECTION:updated--></sub>
 
 ---
 
