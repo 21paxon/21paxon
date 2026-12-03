@@ -146,26 +146,26 @@ I work across the full development lifecycle: analysis, architecture, implementa
 <!--START_SECTION:repos-->
 | Repository | Description | Language | Stars | Last push |
 |---|---|---|---|---|
+| [**ml-python**](https://github.com/21paxon/ml-python) | — | Jupyter Notebook | 0 | 02 Dec 2026 |
+| [**intyoza-mobile**](https://github.com/21paxon/intyoza-mobile) | — | TypeScript | 0 | 02 Dec 2026 |
 | [**NodeJS-Learning1**](https://github.com/21paxon/NodeJS-Learning1) | — | JavaScript | 0 | 29 Nov 2026 |
 | [**22RP00079**](https://github.com/21paxon/22RP00079) | — | R | 0 | 26 Nov 2026 |
 | [**WebApp-Project**](https://github.com/21paxon/WebApp-Project) | — | HTML | 0 | 24 Nov 2026 |
 | [**devops**](https://github.com/21paxon/devops) | — | HTML | 0 | 24 Nov 2026 |
-| [**NewsHub**](https://github.com/21paxon/NewsHub) | — | Roff | 0 | 17 Nov 2026 |
-| [**FULL_ML_PROJECT**](https://github.com/21paxon/FULL_ML_PROJECT) | — | R | 0 | 15 Nov 2026 |
 <!--END_SECTION:repos-->
 
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+- ⬆️ Pushed to [21paxon/intyoza-mobile](https://github.com/21paxon/intyoza-mobile) · 02 Dec 2026
 - ⬆️ Pushed to [21paxon/NodeJS-Learning1](https://github.com/21paxon/NodeJS-Learning1) · 29 Nov 2026
 - 🌱 Created a branch in [21paxon/NodeJS-Learning1](https://github.com/21paxon/NodeJS-Learning1) · 29 Nov 2026
 - 🌱 Created a branch in [21paxon/22RP00079](https://github.com/21paxon/22RP00079) · 26 Nov 2026
 - 🌱 Created a branch in [21paxon/WebApp-Project](https://github.com/21paxon/WebApp-Project) · 24 Nov 2026
 - ⬆️ Pushed to [21paxon/WebApp-Project](https://github.com/21paxon/WebApp-Project) · 24 Nov 2026
-- ⬆️ Pushed to [21paxon/devops](https://github.com/21paxon/devops) · 24 Nov 2026
 <!--END_SECTION:activity-->
 
-<sub>Last refreshed: <!--START_SECTION:updated-->02 Dec 2026, 04:25 (Kigali)<!--END_SECTION:updated--></sub>
+<sub>Last refreshed: <!--START_SECTION:updated-->03 Dec 2026, 09:16 (Kigali)<!--END_SECTION:updated--></sub>
 
 ---
 
