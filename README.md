@@ -146,12 +146,12 @@ I work across the full development lifecycle: analysis, architecture, implementa
 <!--START_SECTION:repos-->
 | Repository | Description | Language | Stars | Last push |
 |---|---|---|---|---|
+| [**csrs**](https://github.com/21paxon/csrs) | — | JavaScript | 0 | 05 Dec 2026 |
 | [**ml-python**](https://github.com/21paxon/ml-python) | — | Jupyter Notebook | 0 | 02 Dec 2026 |
 | [**intyoza-mobile**](https://github.com/21paxon/intyoza-mobile) | — | TypeScript | 0 | 02 Dec 2026 |
 | [**NodeJS-Learning1**](https://github.com/21paxon/NodeJS-Learning1) | — | JavaScript | 0 | 29 Nov 2026 |
 | [**22RP00079**](https://github.com/21paxon/22RP00079) | — | R | 0 | 26 Nov 2026 |
 | [**WebApp-Project**](https://github.com/21paxon/WebApp-Project) | — | HTML | 0 | 24 Nov 2026 |
-| [**devops**](https://github.com/21paxon/devops) | — | HTML | 0 | 24 Nov 2026 |
 <!--END_SECTION:repos-->
 
 ## Recent Activity
@@ -165,7 +165,7 @@ I work across the full development lifecycle: analysis, architecture, implementa
 - ⬆️ Pushed to [21paxon/WebApp-Project](https://github.com/21paxon/WebApp-Project) · 24 Nov 2026
 <!--END_SECTION:activity-->
 
-<sub>Last refreshed: <!--START_SECTION:updated-->05 Dec 2026, 09:44 (Kigali)<!--END_SECTION:updated--></sub>
+<sub>Last refreshed: <!--START_SECTION:updated-->05 Dec 2026, 22:28 (Kigali)<!--END_SECTION:updated--></sub>
 
 ---
 
